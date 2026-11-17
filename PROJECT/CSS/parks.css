@@ -1,0 +1,573 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #172033;
+  background: #fff;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: min(1180px, 92%);
+  margin: 0 auto;
+}
+
+.header {
+  background: #fff;
+  border-bottom: 1px solid #e4eaf2;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-inner {
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.logo {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.logo-russia {
+  color: #174ea6;
+}
+
+.logo-travel {
+  color: #d52b2b;
+}
+
+.navigation {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.navigation a {
+  color: #344054;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+  padding-bottom: 4px;
+}
+
+.navigation a:hover,
+.navigation a.active {
+  color: #174ea6;
+}
+
+.navigation a.active {
+  border-bottom: 2px solid #174ea6;
+}
+
+.page-hero {
+  min-height: 420px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: url("../images/russia.jpg") center/cover;
+}
+
+.page-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(12, 44, 91, 0.92),
+    rgba(23, 78, 166, 0.45),
+    rgba(23, 78, 166, 0.1)
+  );
+}
+
+.page-hero-content {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+}
+
+.page-label {
+  color: #dceaff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.page-hero h1 {
+  font-size: clamp(48px, 7vw, 78px);
+  line-height: 1;
+  letter-spacing: -2px;
+  margin-bottom: 22px;
+}
+
+.page-hero p {
+  max-width: 580px;
+  color: #edf4ff;
+  font-size: 17px;
+}
+
+.intro-section {
+  padding: 75px 0 60px;
+  background: #fff;
+}
+
+.intro-content {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.section-label {
+  color: #174ea6;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.intro-content h2 {
+  font-size: 38px;
+  line-height: 1.2;
+}
+
+.intro-content > p {
+  color: #667085;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.parks-section {
+  padding: 40px 0 90px;
+  background: #f5f8fc;
+}
+
+.parks-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.parks-heading h2 {
+  font-size: 38px;
+}
+
+.parks-count {
+  color: #667085;
+  font-size: 14px;
+}
+
+.park-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.park-card {
+  background: #fff;
+  border: 1px solid #e1e8f1;
+  border-radius: 6px;
+  overflow: hidden;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.park-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 40px rgba(23, 78, 166, 0.13);
+}
+
+.park-image {
+  height: 250px;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+}
+
+.park-1 {
+  background-image:
+    linear-gradient(to bottom, rgba(10, 35, 70, 0.05), rgba(10, 35, 70, 0.35)),
+    url("../images/parks/gorkypark.jpg");
+}
+.park-2 {
+  background-image:
+    linear-gradient(to bottom, rgba(10, 35, 70, 0.05), rgba(10, 35, 70, 0.35)),
+    url("../images/parks/Zaryadye.jpg");
+}
+.park-3 {
+  background-image:
+    linear-gradient(to bottom, rgba(10, 35, 70, 0.05), rgba(10, 35, 70, 0.35)),
+    url("../images/parks/Tsaritsyno.png");
+}
+.park-4 {
+  background-image:
+    linear-gradient(to bottom, rgba(10, 35, 70, 0.05), rgba(10, 35, 70, 0.35)),
+    url("../images/parks/Sokolniki.jpg");
+}
+.park-5 {
+  background-image:
+    linear-gradient(to bottom, rgba(10, 35, 70, 0.05), rgba(10, 35, 70, 0.35)),
+    url("../images/parks/Izmailovsky.jpg");
+}
+.park-6 {
+  background-image:
+    linear-gradient(to bottom, rgba(10, 35, 70, 0.05), rgba(10, 35, 70, 0.35)),
+    url("../images/parks/Olympic.jpg");
+}
+.park-7 {
+  background-image:
+    linear-gradient(to bottom, rgba(10, 35, 70, 0.05), rgba(10, 35, 70, 0.35)),
+    url("../images/parks/Arboretum.jpeg");
+}
+.park-8 {
+  background-image:
+    linear-gradient(to bottom, rgba(10, 35, 70, 0.05), rgba(10, 35, 70, 0.35)),
+    url("../images/parks/Anniversary.jpg");
+}
+.park-9 {
+  background-image:
+    linear-gradient(to bottom, rgba(10, 35, 70, 0.05), rgba(10, 35, 70, 0.35)),
+    url("../images/parks/Yelagin.jpg");
+}
+.park-10 {
+  background-image:
+    linear-gradient(to bottom, rgba(10, 35, 70, 0.05), rgba(10, 35, 70, 0.35)),
+    url("../images/parks/Kislovodsk.jpg");
+}
+.park-11 {
+  background-image:
+    linear-gradient(to bottom, rgba(10, 35, 70, 0.05), rgba(10, 35, 70, 0.35)),
+    url("../images/parks/Ruskeala.jpg");
+}
+.park-12 {
+  background-image:
+    linear-gradient(to bottom, rgba(10, 35, 70, 0.05), rgba(10, 35, 70, 0.35)),
+    url("../images/parks/Curonian.jpeg");
+}
+
+.park-number {
+  position: absolute;
+  top: 18px;
+  left: 20px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 800;
+  background: #174ea6;
+  padding: 7px 10px;
+}
+
+.park-category {
+  position: absolute;
+  bottom: 18px;
+  left: 20px;
+  color: #fff;
+  background: rgba(12, 44, 91, 0.85);
+  padding: 6px 10px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.park-content {
+  padding: 25px;
+}
+
+.park-content h3 {
+  color: #172033;
+  font-size: 23px;
+  margin-bottom: 4px;
+}
+
+.park-location {
+  color: #174ea6;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.park-description {
+  color: #667085;
+  font-size: 14px;
+  line-height: 1.75;
+  min-height: 98px;
+  margin-bottom: 20px;
+}
+
+.park-button {
+  display: inline-flex;
+  align-items: center;
+  color: #174ea6;
+  font-size: 13px;
+  font-weight: 700;
+  border-bottom: 2px solid #174ea6;
+  padding-bottom: 4px;
+  transition: 0.3s ease;
+}
+
+.park-button:hover {
+  color: #d52b2b;
+  border-color: #d52b2b;
+  transform: translateX(4px);
+}
+
+.cta-section {
+  padding: 70px 0;
+  background: #174ea6;
+}
+
+.cta-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.cta-label {
+  color: #dceaff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.cta-content h2 {
+  color: #fff;
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.cta-content p {
+  color: #dceaff;
+  font-size: 14px;
+}
+
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 25px;
+  background: #fff;
+  color: #174ea6;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 4px;
+  white-space: nowrap;
+  transition: 0.3s ease;
+}
+
+.cta-button:hover {
+  background: #d52b2b;
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+.footer {
+  background: #0c2c5b;
+  color: #fff;
+}
+
+.footer-inner {
+  padding: 65px 0;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 60px;
+}
+
+.footer-brand h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.footer-brand p {
+  color: #c8d6eb;
+  max-width: 400px;
+  font-size: 14px;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.footer-links h3 {
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  color: #c8d6eb;
+  font-size: 13px;
+  transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 20px 0;
+  text-align: center;
+}
+
+.footer-bottom p {
+  color: #aebed4;
+  font-size: 12px;
+}
+
+@media (max-width: 1000px) {
+  .navigation {
+    gap: 13px;
+  }
+  .navigation a {
+    font-size: 12px;
+  }
+  .intro-content {
+    gap: 40px;
+  }
+  .park-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .header-inner {
+    flex-direction: column;
+    padding: 18px 0;
+  }
+  .navigation {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px 18px;
+  }
+  .page-hero {
+    min-height: 350px;
+  }
+  .page-hero h1 {
+    font-size: 52px;
+  }
+  .intro-section {
+    padding: 60px 0 40px;
+  }
+  .intro-content {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .parks-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .park-grid {
+    grid-template-columns: 1fr;
+  }
+  .cta-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer-inner {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-hero h1 {
+    font-size: 45px;
+  }
+  .page-hero p {
+    font-size: 15px;
+  }
+  .parks-heading h2 {
+    font-size: 30px;
+  }
+  .park-image {
+    height: 230px;
+  }
+  .park-content {
+    padding: 22px;
+  }
+  .cta-content h2 {
+    font-size: 29px;
+  }
+}
+
+.back-to-top {
+  position: fixed;
+  right: 28px;
+  bottom: 28px;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: #1f5fae;
+  color: #fff;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition:
+    opacity 0.25s ease,
+    visibility 0.25s ease,
+    transform 0.25s ease,
+    background 0.2s ease;
+  z-index: 9999;
+}
+
+.back-to-top:hover {
+  background: #174b8a;
+  transform: translateY(0) scale(1.05);
+}
+
+.back-to-top.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.back-to-top:focus-visible {
+  outline: 3px solid rgba(31, 95, 174, 0.35);
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .back-to-top {
+    right: 18px;
+    bottom: 18px;
+    width: 44px;
+    height: 44px;
+    font-size: 22px;
+  }
+}

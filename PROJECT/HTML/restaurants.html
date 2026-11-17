@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurants | Russia Travel</title>
+    <link rel="stylesheet" href="../CSS/restaurants.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-inner">
+        <a href="../HTML/main.html" class="logo">
+          <span class="logo-russia">RUSSIA</span>
+          <span class="logo-travel">TRAVEL</span>
+        </a>
+        <nav class="navigation">
+          <a href="../HTML/main.html">Home</a>
+          <a href="../HTML/cities.html">Cities</a>
+          <a href="../HTML/attractions.html">Attractions</a>
+          <a href="../HTML/restaurants.html" class="active">Restaurants</a>
+          <a href="../HTML/parks.html">Parks</a>
+          <a href="../HTML/activities.html">Activities</a>
+          <a href="../HTML/reviews.html">Reviews</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="page-hero-overlay"></div>
+      <div class="container page-hero-content">
+        <p class="page-label">TASTE RUSSIA</p>
+        <h1>Russian Restaurants</h1>
+        <p>
+          Discover restaurants, local cuisine and popular places to eat in the
+          biggest cities across Russia.
+        </p>
+      </div>
+    </section>
+
+    <section class="intro-section">
+      <div class="container intro-content">
+        <div>
+          <p class="section-label">DISCOVER MORE</p>
+          <h2>Explore Russian Restaurants</h2>
+        </div>
+        <p>
+          From traditional Russian cuisine to modern restaurants, discover
+          recommended places to eat in six popular Russian cities. Compare the
+          average check, ratings and reviews before choosing your restaurant.
+        </p>
+      </div>
+    </section>
+
+    <main class="restaurants-section">
+      <div class="container">
+        <div class="filter-toggle-wrap">
+          <button
+            type="button"
+            class="filter-toggle"
+            id="toggleRestaurantFilters"
+            aria-expanded="false"
+            aria-controls="restaurantFiltersPanel"
+          >
+            Filters
+          </button>
+        </div>
+        <section
+          class="restaurant-filters"
+          id="restaurantFiltersPanel"
+          aria-label="Restaurant filters"
+          hidden
+        >
+          <div class="filter-heading">
+            <div>
+              <p class="section-label">FIND YOUR PLACE</p>
+              <h2>Filter Restaurants</h2>
+            </div>
+            <button
+              type="button"
+              class="filter-reset"
+              id="resetRestaurantFilters"
+            >
+              Reset filters
+            </button>
+          </div>
+
+          <div class="filter-grid">
+            <div class="filter-group">
+              <label for="restaurantSearch">Search</label
+              ><input
+                type="search"
+                id="restaurantSearch"
+                placeholder="Name, city or cuisine"
+              />
+            </div>
+            <div class="filter-group">
+              <label for="restaurantCity">City</label>
+              <select id="restaurantCity">
+                <option value="all">All cities</option>
+                <option value="Moscow">Moscow</option>
+                <option value="Saint Petersburg">Saint Petersburg</option>
+                <option value="Sochi">Sochi</option>
+                <option value="Kazan">Kazan</option>
+                <option value="Vladivostok">Vladivostok</option>
+                <option value="Yekaterinburg">Yekaterinburg</option>
+              </select>
+            </div>
+
+            <div class="filter-group filter-range-group">
+              <label>Average check (₽)</label>
+              <div class="range-inputs">
+                <input
+                  type="number"
+                  id="restaurantPriceMin"
+                  min="0"
+                  step="100"
+                  placeholder="From"
+                />
+                <span>—</span>
+                <input
+                  type="number"
+                  id="restaurantPriceMax"
+                  min="0"
+                  step="100"
+                  placeholder="To"
+                />
+              </div>
+            </div>
+
+            <div class="filter-group filter-range-group">
+              <label>Rating</label>
+              <div class="range-inputs">
+                <input
+                  type="number"
+                  id="restaurantRatingMin"
+                  min="0"
+                  max="5"
+                  step="0.1"
+                  placeholder="From"
+                />
+                <span>—</span>
+                <input
+                  type="number"
+                  id="restaurantRatingMax"
+                  min="0"
+                  max="5"
+                  step="0.1"
+                  placeholder="To"
+                />
+              </div>
+            </div>
+          </div>
+
+          <p
+            class="filter-results"
+            id="restaurantFilterResults"
+            aria-live="polite"
+          >
+            Showing all 18 restaurants
+          </p>
+        </section>
+        <div id="restaurantGroups"></div>
+      </div>
+    </main>
+
+    <section class="cta-section">
+      <div class="container cta-content">
+        <div>
+          <p class="section-label">SHARE YOUR EXPERIENCE</p>
+          <h2>Have you visited a restaurant?</h2>
+          <p>
+            Leave a review and help other travelers choose the best places to
+            eat.
+          </p>
+        </div>
+        <a href="../HTML/parks.html" class="cta-button">Explore Parks →</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <h2>RUSSIA TRAVEL</h2>
+          <p>
+            Discover Russia through its cities, attractions, restaurants, parks
+            and activities.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h3>Explore</h3>
+          <a href="../HTML/main.html">Home</a>
+          <a href="../HTML/cities.html">Cities</a>
+          <a href="../HTML/attractions.html">Attractions</a>
+          <a href="../HTML/restaurants.html">Restaurants</a>
+          <a href="../HTML/parks.html">Parks</a>
+          <a href="../HTML/activities.html">Activities</a>
+        </div>
+        <div class="footer-links">
+          <h3>Information</h3>
+          <a href="../HTML/reviews.html">Reviews</a>
+          <a href="../HTML/main.html#trip-planner">Plan a Trip</a>
+          <a href="../HTML/reviews.html#write-review">Write a Review</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Russia Travel. All Rights Reserved.</p>
+      </div>
+    </footer>
+    <script src="../JS/script.js" defer></script>
+  </body>
+</html>
