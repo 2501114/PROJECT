@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Russia Travel</title>
+    <link rel="stylesheet" href="../CSS/main.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-inner">
+        <a href="../HTML/main.html" class="logo">
+          <span class="logo-russia">RUSSIA</span>
+          <span class="logo-travel">TRAVEL</span>
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="siteNavigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="navigation" id="siteNavigation">
+          <a href="../HTML/main.html" class="active">Home</a>
+          <a href="../HTML/cities.html">Cities</a>
+          <a href="../HTML/attractions.html">Attractions</a>
+          <a href="../HTML/restaurants.html">Restaurants</a>
+          <a href="../HTML/parks.html">Parks</a>
+          <a href="../HTML/activities.html">Activities</a>
+          <a href="../HTML/reviews.html">Reviews</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <p class="hero-subtitle">TRAVEL • DISCOVER • EXPERIENCE</p>
+
+        <h1>
+          Discover<br />
+          <span>Russia</span>
+        </h1>
+
+        <p class="hero-description">
+          Explore amazing cities, beautiful attractions, delicious restaurants,
+          peaceful parks and unforgettable activities across Russia.
+        </p>
+
+        <a href="../HTML/cities.html" class="hero-button">
+          Explore Now
+          <span>→</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="trip-planner" id="trip-planner">
+      <div class="container">
+        <div class="planner-heading">
+          <div>
+            <p class="section-label">PLAN YOUR JOURNEY</p>
+            <h2>Build a simple Russia trip</h2>
+          </div>
+          <p>
+            Choose your trip length and interests. We will suggest a starting
+            itinerary.
+          </p>
+        </div>
+
+        <div class="planner-controls">
+          <div class="planner-group">
+            <label for="tripDays">Trip length</label>
+            <select id="tripDays">
+              <option value="3">3 days</option>
+              <option value="5" selected>5 days</option>
+              <option value="7">7 days</option>
+              <option value="10">10+ days</option>
+            </select>
+          </div>
+
+          <div class="planner-group planner-interests">
+            <span class="planner-label">Interests</span>
+            <div class="interest-options">
+              <button
+                type="button"
+                class="interest-chip active"
+                data-interest="culture"
+              >
+                Culture
+              </button>
+              <button type="button" class="interest-chip" data-interest="food">
+                Food
+              </button>
+              <button
+                type="button"
+                class="interest-chip"
+                data-interest="nature"
+              >
+                Nature
+              </button>
+              <button type="button" class="interest-chip" data-interest="city">
+                City life
+              </button>
+            </div>
+          </div>
+
+          <button type="button" class="planner-button" id="buildTrip">
+            Build My Trip →
+          </button>
+        </div>
+
+        <div class="planner-result" id="plannerResult" hidden></div>
+      </div>
+    </section>
+
+    <section class="section cities-section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-label">EXPLORE RUSSIA</p>
+            <h2>Popular Cities</h2>
+          </div>
+
+          <a href="../HTML/cities.html" class="view-all"> View All → </a>
+        </div>
+
+        <div class="city-grid">
+          <a href="../HTML/cities.html" class="city-card">
+            <div class="card-image moscow">
+              <div class="card-overlay"></div>
+              <div class="city-info">
+                <span>01</span>
+                <h3>Moscow</h3>
+                <p>Capital of Russia</p>
+              </div>
+            </div>
+          </a>
+
+          <a href="../HTML/cities.html" class="city-card">
+            <div class="card-image saint-petersburg">
+              <div class="card-overlay"></div>
+              <div class="city-info">
+                <span>02</span>
+                <h3>Saint Petersburg</h3>
+                <p>City of Culture</p>
+              </div>
+            </div>
+          </a>
+
+          <a href="../HTML/cities.html" class="city-card">
+            <div class="card-image sochi">
+              <div class="card-overlay"></div>
+              <div class="city-info">
+                <span>03</span>
+                <h3>Sochi</h3>
+                <p>Sea & Mountains</p>
+              </div>
+            </div>
+          </a>
+
+          <a href="../HTML/cities.html" class="city-card">
+            <div class="card-image kazan">
+              <div class="card-overlay"></div>
+              <div class="city-info">
+                <span>04</span>
+                <h3>Kazan</h3>
+                <p>Culture & History</p>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section light-section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-label">MUST-SEE PLACES</p>
+            <h2>Popular Attractions</h2>
+          </div>
+
+          <a href="../HTML/attractions.html" class="view-all"> View All → </a>
+        </div>
+
+        <div class="place-grid">
+          <article class="place-card">
+            <div class="place-image red-square">
+              <span class="place-category">LANDMARK</span>
+            </div>
+
+            <div class="place-content">
+              <h3>Red Square</h3>
+              <p class="location">📍 Moscow</p>
+
+              <p class="place-description">
+                One of the most famous landmarks in Russia, located in the heart
+                of Moscow.
+              </p>
+
+              <div class="rating">
+                <span>★★★★★</span>
+                <strong>4.9</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="place-card">
+            <div class="place-image hermitage">
+              <span class="place-category">MUSEUM</span>
+            </div>
+
+            <div class="place-content">
+              <h3>The Hermitage Museum</h3>
+              <p class="location">📍 Saint Petersburg</p>
+
+              <p class="place-description">
+                A world-famous museum with an impressive collection of art and
+                history.
+              </p>
+
+              <div class="rating">
+                <span>★★★★★</span>
+                <strong>4.8</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="place-card">
+            <div class="place-image kremlin">
+              <span class="place-category">HISTORY</span>
+            </div>
+
+            <div class="place-content">
+              <h3>Moscow Kremlin</h3>
+              <p class="location">📍 Moscow</p>
+
+              <p class="place-description">
+                A historic fortified complex and one of Russia's most
+                recognizable landmarks.
+              </p>
+
+              <div class="rating">
+                <span>★★★★★</span>
+                <strong>4.9</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-label">TASTE RUSSIA</p>
+            <h2>Recommended Restaurants</h2>
+          </div>
+
+          <a href="../HTML/restaurants.html" class="view-all"> View All → </a>
+        </div>
+
+        <div class="restaurant-grid">
+          <article class="restaurant-card">
+            <div class="restaurant-image restaurant-one">
+              <span>RUSSIAN CUISINE</span>
+            </div>
+
+            <div class="restaurant-content">
+              <div class="restaurant-top">
+                <h3>Dr. Zhivago</h3>
+
+                <div class="rating">
+                  <span>★★★★★</span>
+                  <strong>4.8</strong>
+                </div>
+              </div>
+
+              <p class="location">📍 Moscow</p>
+
+              <p>Traditional Russian cuisine with a modern presentation.</p>
+            </div>
+          </article>
+
+          <article class="restaurant-card">
+            <div class="restaurant-image restaurant-two">
+              <span>LOCAL FOOD</span>
+            </div>
+
+            <div class="restaurant-content">
+              <div class="restaurant-top">
+                <h3>Café Pushkin</h3>
+
+                <div class="rating">
+                  <span>★★★★★</span>
+                  <strong>4.9</strong>
+                </div>
+              </div>
+
+              <p class="location">📍 Moscow</p>
+
+              <p>
+                A unique dining experience inspired by Russian history and
+                culture.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section blue-section">
+      <div class="container">
+        <div class="section-heading white-heading">
+          <div>
+            <p class="section-label">NATURE & RELAXATION</p>
+            <h2>Parks & Nature</h2>
+          </div>
+
+          <a href="../HTML/parks.html" class="view-all white-link">
+            View All →
+          </a>
+        </div>
+
+        <div class="nature-grid">
+          <a href="../HTML/parks.html" class="nature-card nature-one">
+            <div class="nature-overlay"></div>
+
+            <div class="nature-content">
+              <span>PARK</span>
+              <h3>Gorky Park</h3>
+              <p>Moscow</p>
+            </div>
+          </a>
+
+          <a href="../HTML/parks.html" class="nature-card nature-two">
+            <div class="nature-overlay"></div>
+
+            <div class="nature-content">
+              <span>NATURE</span>
+              <h3>Lake Baikal</h3>
+              <p>Siberia</p>
+            </div>
+          </a>
+
+          <a href="../HTML/parks.html" class="nature-card nature-three">
+            <div class="nature-overlay"></div>
+
+            <div class="nature-content">
+              <span>NATIONAL PARK</span>
+              <h3>Sochi National Park</h3>
+              <p>Sochi</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section light-section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-label">EXPERIENCE MORE</p>
+            <h2>Popular Activities</h2>
+          </div>
+
+          <a href="../HTML/activities.html" class="view-all"> View All → </a>
+        </div>
+
+        <div class="activity-grid">
+          <a href="../HTML/activities.html" class="activity-card">
+            <div class="activity-icon">🏔️️</div>
+            <h3>Mountain Adventures</h3>
+            <p>Discover beautiful mountains and exciting outdoor activities.</p>
+          </a>
+
+          <a href="../HTML/activities.html" class="activity-card">
+            <div class="activity-icon">🏛️</div>
+            <h3>City Tours</h3>
+            <p>
+              Explore the history, architecture and culture of Russian cities.
+            </p>
+          </a>
+
+          <a href="../HTML/activities.html" class="activity-card">
+            <div class="activity-icon">🎿</div>
+            <h3>Winter Activities</h3>
+            <p>Enjoy skiing, snowboarding and other winter experiences.</p>
+          </a>
+
+          <a href="../HTML/activities.html" class="activity-card">
+            <div class="activity-icon">🍽️️</div>
+            <h3>Food Experiences</h3>
+            <p>Taste traditional Russian food and discover local cuisine.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-label">TRAVELER EXPERIENCES</p>
+            <h2>Latest Reviews</h2>
+          </div>
+
+          <a href="../HTML/reviews.html" class="view-all"> View All → </a>
+        </div>
+
+        <div class="review-grid">
+          <article class="review-card">
+            <div class="review-header">
+              <div class="avatar">A</div>
+
+              <div>
+                <h3>Alex</h3>
+                <p>Moscow, Russia</p>
+              </div>
+            </div>
+
+            <div class="review-stars">★★★★★</div>
+
+            <p class="review-text">
+              "Moscow was amazing! Red Square and the Kremlin were the
+              highlights of my trip."
+            </p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-header">
+              <div class="avatar">M</div>
+
+              <div>
+                <h3>Maria</h3>
+                <p>Saint Petersburg, Russia</p>
+              </div>
+            </div>
+
+            <div class="review-stars">★★★★★</div>
+
+            <p class="review-text">
+              "Saint Petersburg has beautiful architecture and incredible
+              museums. Highly recommended!"
+            </p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-header">
+              <div class="avatar">D</div>
+
+              <div>
+                <h3>Daniel</h3>
+                <p>Sochi, Russia</p>
+              </div>
+            </div>
+
+            <div class="review-stars">★★★★★</div>
+
+            <p class="review-text">
+              "A perfect place for both nature and relaxation. I really enjoyed
+              my trip."
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <h2>RUSSIA TRAVEL</h2>
+          <p>
+            Discover Russia through its cities, attractions, restaurants, parks
+            and activities.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h3>Explore</h3>
+          <a href="../HTML/cities.html">Cities</a>
+          <a href="../HTML/attractions.html">Attractions</a>
+          <a href="../HTML/restaurants.html">Restaurants</a>
+          <a href="../HTML/parks.html">Parks</a>
+          <a href="../HTML/activities.html">Activities</a>
+        </div>
+
+        <div class="footer-links">
+          <h3>Information</h3>
+          <a href="../HTML/reviews.html">Reviews</a>
+          <a href="../HTML/main.html#trip-planner">Plan a Trip</a>
+          <a href="../HTML/reviews.html#write-review">Write a Review</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Russia Travel. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script src="../JS/script.js"></script>
+  </body>
+</html>

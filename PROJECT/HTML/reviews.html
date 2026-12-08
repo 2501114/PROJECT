@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reviews | Russia Travel</title>
+    <link rel="stylesheet" href="../CSS/reviews.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-inner">
+        <a href="../HTML/main.html" class="logo">
+          <span class="logo-russia">RUSSIA</span>
+          <span class="logo-travel">TRAVEL</span>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="siteNavigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="navigation" id="siteNavigation">
+          <a href="../HTML/main.html">Home</a>
+          <a href="../HTML/cities.html">Cities</a>
+          <a href="../HTML/attractions.html">Attractions</a>
+          <a href="../HTML/restaurants.html">Restaurants</a>
+          <a href="../HTML/parks.html">Parks</a>
+          <a href="../HTML/activities.html">Activities</a>
+          <a href="../HTML/reviews.html" class="active">Reviews</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="page-hero-overlay"></div>
+      <div class="container page-hero-content">
+        <div class="page-label">TRAVELER EXPERIENCES</div>
+        <h1>Reviews</h1>
+        <p>
+          Read experiences from travelers and share your own opinion about
+          restaurants and parks across Russia.
+        </p>
+      </div>
+    </section>
+
+    <section class="intro-section">
+      <div class="container intro-content">
+        <div>
+          <div class="section-label">TRAVELER VOICES</div>
+          <h2>What Travelers Say</h2>
+        </div>
+        <p>
+          Discover impressions about places featured on Russia Travel. Your
+          review can help other travelers choose where to eat, relax and
+          explore.
+        </p>
+      </div>
+    </section>
+
+    <section class="reviews-section">
+      <div class="container">
+        <div class="reviews-heading">
+          <div>
+            <div class="section-label">LATEST REVIEWS</div>
+            <h2>Traveler Experiences</h2>
+          </div>
+        </div>
+
+        <div class="review-summary">
+          <div><strong>4.8</strong><span>Average rating</span></div>
+          <div><strong>127+</strong><span>Traveler reviews</span></div>
+          <div><strong>6</strong><span>Destinations</span></div>
+        </div>
+        <div
+          class="review-filters"
+          id="reviewFilters"
+          aria-label="Filter reviews"
+        >
+          <button
+            type="button"
+            class="review-filter active"
+            data-review-filter="all"
+          >
+            All
+          </button>
+          <button
+            type="button"
+            class="review-filter"
+            data-review-filter="Moscow"
+          >
+            Moscow
+          </button>
+          <button
+            type="button"
+            class="review-filter"
+            data-review-filter="Saint Petersburg"
+          >
+            Saint Petersburg
+          </button>
+          <button
+            type="button"
+            class="review-filter"
+            data-review-filter="Sochi"
+          >
+            Sochi
+          </button>
+          <button
+            type="button"
+            class="review-filter"
+            data-review-filter="Kazan"
+          >
+            Kazan
+          </button>
+          <button
+            type="button"
+            class="review-filter"
+            data-review-filter="Vladivostok"
+          >
+            Vladivostok
+          </button>
+          <button
+            type="button"
+            class="review-filter"
+            data-review-filter="Yekaterinburg"
+          >
+            Yekaterinburg
+          </button>
+        </div>
+
+        <div class="review-grid">
+          <article class="review-card" data-city="Moscow">
+            <div class="review-top">
+              <div class="review-avatar">A</div>
+              <div>
+                <h3>Anna</h3>
+                <p>Moscow</p>
+              </div>
+              <div class="stars">★★★★★</div>
+            </div>
+            <div class="review-place">Dr. Zhivago</div>
+            <p class="review-text">
+              Amazing location near the Kremlin and a beautiful view. The food
+              was very good and the atmosphere felt special.
+            </p>
+          </article>
+
+          <article class="review-card" data-city="Saint Petersburg">
+            <div class="review-top">
+              <div class="review-avatar">M</div>
+              <div>
+                <h3>Michael</h3>
+                <p>Saint Petersburg</p>
+              </div>
+              <div class="stars">★★★★☆</div>
+            </div>
+            <div class="review-place">Harvest</div>
+            <p class="review-text">
+              A stylish restaurant with interesting dishes and a relaxed
+              atmosphere. Great choice for a longer dinner.
+            </p>
+          </article>
+
+          <article class="review-card" data-city="Sochi">
+            <div class="review-top">
+              <div class="review-avatar">S</div>
+              <div>
+                <h3>Sofia</h3>
+                <p>Sochi</p>
+              </div>
+              <div class="stars">★★★★★</div>
+            </div>
+            <div class="review-place">Barceloneta</div>
+            <p class="review-text">
+              Loved the seaside atmosphere and fresh food. A nice place to visit
+              after walking around the Olympic area.
+            </p>
+          </article>
+
+          <article class="review-card" data-city="Moscow">
+            <div class="review-top">
+              <div class="review-avatar">D</div>
+              <div>
+                <h3>Daniel</h3>
+                <p>Moscow</p>
+              </div>
+              <div class="stars">★★★★★</div>
+            </div>
+            <div class="review-place">Gorky Park</div>
+            <p class="review-text">
+              One of my favorite places in Moscow. Perfect for walking, relaxing
+              and spending several hours outdoors.
+            </p>
+          </article>
+
+          <article class="review-card" data-city="Saint Petersburg">
+            <div class="review-top">
+              <div class="review-avatar">E</div>
+              <div>
+                <h3>Elena</h3>
+                <p>Saint Petersburg</p>
+              </div>
+              <div class="stars">★★★★★</div>
+            </div>
+            <div class="review-place">Yelagin Island</div>
+            <p class="review-text">
+              Very peaceful and green. It is a great escape from the busy city
+              and ideal for a long walk.
+            </p>
+          </article>
+
+          <article class="review-card" data-city="Kislovodsk">
+            <div class="review-top">
+              <div class="review-avatar">K</div>
+              <div>
+                <h3>Kevin</h3>
+                <p>Kislovodsk</p>
+              </div>
+              <div class="stars">★★★★☆</div>
+            </div>
+            <div class="review-place">Kislovodsk National Park</div>
+            <p class="review-text">
+              Beautiful mountain scenery and many walking routes. I recommend
+              going early to enjoy the views without crowds.
+            </p>
+          </article>
+
+          <article class="review-card" data-city="Moscow">
+            <div class="review-top">
+              <div class="review-avatar">N</div>
+              <div>
+                <h3>Natalia</h3>
+                <p>Moscow</p>
+              </div>
+              <div class="stars">★★★★★</div>
+            </div>
+            <div class="review-place">White Rabbit</div>
+            <p class="review-text">
+              The interior and city view were impressive. The menu was creative
+              and the whole evening felt memorable.
+            </p>
+          </article>
+
+          <article class="review-card" data-city="Moscow">
+            <div class="review-top">
+              <div class="review-avatar">R</div>
+              <div>
+                <h3>Roman</h3>
+                <p>Moscow</p>
+              </div>
+              <div class="stars">★★★★☆</div>
+            </div>
+            <div class="review-place">Zaryadye Park</div>
+            <p class="review-text">
+              A modern and beautiful park close to the main sights. The
+              viewpoints are especially worth visiting around sunset.
+            </p>
+          </article>
+
+          <article class="review-card" data-city="Sortavala">
+            <div class="review-top">
+              <div class="review-avatar">L</div>
+              <div>
+                <h3>Lisa</h3>
+                <p>Sortavala</p>
+              </div>
+              <div class="stars">★★★★★</div>
+            </div>
+            <div class="review-place">Ruskeala Mountain Park</div>
+            <p class="review-text">
+              The marble canyon and turquoise water looked incredible in person.
+              Definitely worth adding to a Karelia trip.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="form-section" id="write-review">
+      <div class="container">
+        <div class="form-heading">
+          <div class="section-label">SHARE YOUR EXPERIENCE</div>
+          <h2>Leave a Review</h2>
+          <p>Tell other travelers about a restaurant or park you visited.</p>
+        </div>
+
+        <form
+          class="review-form"
+          action="#"
+          method="post"
+          enctype="multipart/form-data"
+        >
+          <div class="form-group">
+            <label for="place">Choose a restaurant or park</label>
+            <select id="place" name="place" required>
+              <option value="" selected disabled>Select a place</option>
+              <optgroup label="Restaurants — Moscow">
+                <option>Dr. Zhivago</option>
+                <option>White Rabbit</option>
+                <option>Selfie</option>
+              </optgroup>
+              <optgroup label="Restaurants — Saint Petersburg">
+                <option>Harvest</option>
+                <option>Birch</option>
+                <option>EM</option>
+              </optgroup>
+              <optgroup label="Restaurants — Sochi">
+                <option>Barceloneta</option>
+                <option>Khudozhnik</option>
+                <option>Voda</option>
+              </optgroup>
+              <optgroup label="Restaurants — Kazan">
+                <option>Tatarstan</option>
+                <option>Tararskaya Usadba</option>
+                <option>Agafredo</option>
+              </optgroup>
+              <optgroup label="Restaurants — Vladivostok">
+                <option>Tokyo Sushi Bar</option>
+                <option>Supra</option>
+                <option>Moloko &amp; Med</option>
+              </optgroup>
+              <optgroup label="Restaurants — Yekaterinburg">
+                <option>Pashtet</option>
+                <option>Troekurov</option>
+                <option>Panorama</option>
+              </optgroup>
+              <optgroup label="Parks">
+                <option>Gorky Park</option>
+                <option>Zaryadye Park</option>
+                <option>Tsaritsyno</option>
+                <option>Sokolniki Park</option>
+                <option>Izmailovsky Park</option>
+                <option>Olympic Park</option>
+                <option>Sochi Arboretum</option>
+                <option>300th Anniversary Park</option>
+                <option>Yelagin Island</option>
+                <option>Kislovodsk National Park</option>
+                <option>Ruskeala Mountain Park</option>
+                <option>Curonian Spit National Park</option>
+              </optgroup>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="comment">Comment</label>
+            <textarea
+              id="comment"
+              name="comment"
+              rows="7"
+              placeholder="Write your experience here..."
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="photo">Attach a file</label>
+              <input
+                type="file"
+                id="photo"
+                name="photo"
+                accept="image/*,.pdf"
+              />
+              <small>Optional. JPG, PNG or PDF.</small>
+            </div>
+            <div class="form-group">
+              <label>Rating</label>
+              <div class="rating-input">
+                <input
+                  type="radio"
+                  id="star5"
+                  name="rating"
+                  value="5"
+                  required
+                />
+                <label for="star5">★</label>
+                <input type="radio" id="star4" name="rating" value="4" />
+                <label for="star4">★</label>
+                <input type="radio" id="star3" name="rating" value="3" />
+                <label for="star3">★</label>
+                <input type="radio" id="star2" name="rating" value="2" />
+                <label for="star2">★</label>
+                <input type="radio" id="star1" name="rating" value="1" />
+                <label for="star1">★</label>
+              </div>
+              <small>Select from 1 to 5 stars.</small>
+            </div>
+          </div>
+
+          <button type="submit" class="submit-button">Submit Review →</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <h2>RUSSIA TRAVEL</h2>
+          <p>
+            A simple travel guide to the cities, attractions, restaurants, parks
+            and experiences of Russia.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h3>Explore</h3>
+          <a href="../HTML/main.html">Home</a>
+          <a href="../HTML/cities.html">Cities</a>
+          <a href="../HTML/attractions.html">Attractions</a>
+          <a href="../HTML/restaurants.html">Restaurants</a>
+          <a href="../HTML/parks.html">Parks</a>
+          <a href="../HTML/activities.html">Activities</a>
+        </div>
+        <div class="footer-links">
+          <h3>Information</h3>
+          <a href="../HTML/reviews.html">Reviews</a>
+          <a href="../HTML/main.html#trip-planner">Plan a Trip</a>
+          <a href="../HTML/reviews.html#write-review">Write a Review</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Russia Travel. All rights reserved.</p>
+      </div>
+    </footer>
+    <script src="../JS/script.js"></script>
+  </body>
+</html>
